@@ -1,1 +1,3 @@
 Welcome to the twitteroauth wiki!
+
+*Please read the [[documentation]]
