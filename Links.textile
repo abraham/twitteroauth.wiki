@@ -4,6 +4,7 @@ h2. Official
 * "PHP":http://php.net
 
 h2. Community HowTos
+* "PIN-based OAuth Using PHP":http://kovshenin.com/archives/twitter-api-pin-based-oauth-php/ by  "@kovshenin":http://twitter.com/kovshenin
 * "Automated Serverside Tweeting Using OAuth":http://kovshenin.com/archives/automatic-tweet-oauth/ by "@kovshenin":http://twitter.com/kovshenin
 * "Writing Your First Twitter Application with OAuth":http://www.snipe.net/2009/07/writing-your-first-twitter-application-with-oauth/ by "@snipeyhead":http://twitter.com/snipeyhead
 
