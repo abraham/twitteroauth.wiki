@@ -2,6 +2,7 @@ h2. Official
 * "Twitter API Wiki":http://apiwiki.twitter.com
 * "OAuth":http://oauth.net
 * "PHP":http://php.net
+* "@OAuthLib:http://twitter.com/oauthlib on Twitter
 
 h2. Community HowTos
 * "Switching to v2.x":http://kovshenin.com/archives/the-twitter-oauth-php-class-gets-even-better/ by "@kovshenin":http://twitter.com/kovshenin
