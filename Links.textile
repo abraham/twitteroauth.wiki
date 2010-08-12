@@ -8,6 +8,7 @@ h2. Community HowTos
 * "Writing Your First Twitter Application with OAuth":http://www.snipe.net/2009/07/writing-your-first-twitter-application-with-oauth/ by "@snipeyhead":http://twitter.com/snipeyhead
 
 h2. Projects using TwitterOAuth
+* "Brazen Careerist":http://www.brazencareerist.com by "@BrazenCareerist":http://twitter.com/brazencareerist
 * "HybridAuth":http://hybridauth.sourceforge.net/ by "@hybridAuth":http://twitter.com/hybridAuth
 * "HabboWiki":http://habbowiki.org by "@hintswen":http://twitter.com/hintswen
 * "Thingfo":http://www.thingfo.com by "@thingfo":http://twitter.com/thingfo
