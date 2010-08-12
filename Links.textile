@@ -5,3 +5,7 @@ h2. Official
 h2. Community HowTos
 * "Automated Serverside Tweeting Using OAuth":http://kovshenin.com/archives/automatic-tweet-oauth/ by "@kovshenin":http://twitter.com/kovshenin
 * "Writing Your First Twitter Application with OAuth":http://www.snipe.net/2009/07/writing-your-first-twitter-application-with-oauth/ by "@snipeyhead":http://twitter.com/snipeyhead
+
+h2. Projects using TwitterOAuth
+* "phpbb3 Sign in with twitter":http://dirtmind.wordpress.com/2009/07/21/phpbb3-sign-in-with-twitter/ by "@dirtmind":http://twitter.com/dirtmind
+* "Twigel":http://www.wuestenigel.com/twigel/ by "@wuestenigel":http://twitter.com/wuestenigel
