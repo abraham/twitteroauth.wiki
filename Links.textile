@@ -2,39 +2,40 @@ h2. Official
 * "Twitter API Wiki":http://apiwiki.twitter.com
 * "OAuth":http://oauth.net
 * "PHP":http://php.net
-* "@OAuthLib":http://twitter.com/oauthlib on Twitter
+* "@OAuthLib":https://twitter.com/oauthlib on Twitter
 
 h2. Community HowTos
-* "Switching to v2.x":http://kovshenin.com/archives/the-twitter-oauth-php-class-gets-even-better/ by "@kovshenin":http://twitter.com/kovshenin
-* "Fire Eagle PHP Walkthrough":http://fireeagle.yahoo.net/developer/documentation/php_walkthru by "@fireeagle":http://twitter.com/fireeagle
-* "PIN-based OAuth Using PHP":http://kovshenin.com/archives/twitter-api-pin-based-oauth-php/ by  "@kovshenin":http://twitter.com/kovshenin
-* "Automated Serverside Tweeting Using OAuth":http://kovshenin.com/archives/automatic-tweet-oauth/ by "@kovshenin":http://twitter.com/kovshenin
-* "Writing Your First Twitter Application with OAuth":http://www.snipe.net/2009/07/writing-your-first-twitter-application-with-oauth/ by "@snipeyhead":http://twitter.com/snipeyhead
+* "How To: PHP OAuth Twitter":http://blog.evandavey.com/2010/02/how-to-php-oauth-twitter.html by "@ewandaley":https://twitter.com/ewandaley
+* "Switching to v2.x":http://kovshenin.com/archives/the-twitter-oauth-php-class-gets-even-better/ by "@kovshenin":https://twitter.com/kovshenin
+* "Fire Eagle PHP Walkthrough":http://fireeagle.yahoo.net/developer/documentation/php_walkthru by "@fireeagle":https://twitter.com/fireeagle
+* "PIN-based OAuth Using PHP":http://kovshenin.com/archives/twitter-api-pin-based-oauth-php/ by  "@kovshenin":https://twitter.com/kovshenin
+* "Automated Serverside Tweeting Using OAuth":http://kovshenin.com/archives/automatic-tweet-oauth/ by "@kovshenin":https://twitter.com/kovshenin
+* "Writing Your First Twitter Application with OAuth":http://www.snipe.net/2009/07/writing-your-first-twitter-application-with-oauth/ by "@snipeyhead":https://twitter.com/snipeyhead
 
 h2. Projects using TwitterOAuth
 * "BuzzTweep":http://www.buzztweep.com/ by "@Ramanean":https://twitter.com/Ramanean
-* "FileSocial":http://filesocial.com by "@ideateca":http://twitter.com/ideateca
+* "FileSocial":http://filesocial.com by "@ideateca":https://twitter.com/ideateca
 * "sfTwitterAuthPlugin":http://www.symfony-project.org/plugins/sfTwitterAuthPlugin by "@tommybgoode":https://twitter.com/tommybgoode
-* "Chirplace":http://chirplace.com by "@Chirplace":http://twitter.com/chirplace
-* "FavorLists":http://favorlists.com by "@haideralmosawi":http://twitter.com/haideralmosawi
-* "GeoDeals":http://bokudeals.com by "@c2theg":http://twitter.com/c2theg
+* "Chirplace":http://chirplace.com by "@Chirplace":https://twitter.com/chirplace
+* "FavorLists":http://favorlists.com by "@haideralmosawi":https://twitter.com/haideralmosawi
+* "GeoDeals":http://bokudeals.com by "@c2theg":https://twitter.com/c2theg
 * "vBulletin Tweet Poster":http://www.vbulletin.org/forum/showthread.php?t=216346 by "Milad":http://www.vbulletin.org/forum/member.php?u=82891
-* "Tweet Blender WordPress Plugin":http://wordpress.org/extend/plugins/tweet-blender/ by "@tweetblender":http://twitter.com/tweetblender
+* "Tweet Blender WordPress Plugin":http://wordpress.org/extend/plugins/tweet-blender/ by "@tweetblender":https://twitter.com/tweetblender
 * "PHP-S100QlL":http://php-s100ql.sourceforge.jp/ by "webmaster7777jp":http://sourceforge.jp/users/webmaster7777jp/
-* "GPS Log":http://gpslogapp.com/ by "@GPSLog":http://twitter.com/gpslog
-* "Donate My Tweets":http://donatemytweets.com/ by "@lyleg":http://twitter.com/lyleg
-* "Kohana Module":http://github.com/antpaw/kohana_twitteroauth by "@antpaw":http://twitter.com/antpaw
-* "Tracly":http://trac.ly/ by "@sopppas":http://twitter.com/sopppas
-* "Shortlst":http://shortlst.com/ by "@icodemyownshit":http://twitter.com/icodemyownshit
-* "simpleTAPI":http://tech.gtaero.net/code/twitter-api-library by "@Navarr":http://twitter.com/navarr
-* "TwCLI":http://twcli.koneko-chan.net/ by "@Navarr":http://twitter.com/navarr
-* "Awesome Lists":http://awesomeli.st by "@AwesomeLists":http://twitter.com/awesomelists
-* "PS3 Heroes":http://ps3heroes.com by "@dirk_olbertz":http://twitter.com/dirk_olbertz
-* "Brazen Careerist":http://www.brazencareerist.com by "@BrazenCareerist":http://twitter.com/brazencareerist
-* "HybridAuth":http://hybridauth.sourceforge.net/ by "@hybridAuth":http://twitter.com/hybridAuth
-* "HabboWiki":http://habbowiki.org by "@hintswen":http://twitter.com/hintswen
-* "Thingfo":http://www.thingfo.com by "@thingfo":http://twitter.com/thingfo
-* "phpbb3 Sign in with twitter":http://dirtmind.wordpress.com/2009/07/21/phpbb3-sign-in-with-twitter/ by "@dirtmind":http://twitter.com/dirtmind
-* "Twigel":http://www.wuestenigel.com/twigel/ by "@wuestenigel":http://twitter.com/wuestenigel
-* "Hawkee":http://www.hawkee.com/ by "@Hawkee":http://twitter.com/Hawkee
-* "Foller.me":http://foller.me/ by "@kovshenin":http://twitter.com/kovshenin
+* "GPS Log":http://gpslogapp.com/ by "@GPSLog":https://twitter.com/gpslog
+* "Donate My Tweets":http://donatemytweets.com/ by "@lyleg":https://twitter.com/lyleg
+* "Kohana Module":http://github.com/antpaw/kohana_twitteroauth by "@antpaw":https://twitter.com/antpaw
+* "Tracly":http://trac.ly/ by "@sopppas":https://twitter.com/sopppas
+* "Shortlst":http://shortlst.com/ by "@icodemyownshit":https://twitter.com/icodemyownshit
+* "simpleTAPI":http://tech.gtaero.net/code/twitter-api-library by "@Navarr":https://twitter.com/navarr
+* "TwCLI":http://twcli.koneko-chan.net/ by "@Navarr":https://twitter.com/navarr
+* "Awesome Lists":http://awesomeli.st by "@AwesomeLists":https://twitter.com/awesomelists
+* "PS3 Heroes":http://ps3heroes.com by "@dirk_olbertz":https://twitter.com/dirk_olbertz
+* "Brazen Careerist":http://www.brazencareerist.com by "@BrazenCareerist":https://twitter.com/brazencareerist
+* "HybridAuth":http://hybridauth.sourceforge.net/ by "@hybridAuth":https://twitter.com/hybridAuth
+* "HabboWiki":http://habbowiki.org by "@hintswen":https://twitter.com/hintswen
+* "Thingfo":http://www.thingfo.com by "@thingfo":https://twitter.com/thingfo
+* "phpbb3 Sign in with twitter":http://dirtmind.wordpress.com/2009/07/21/phpbb3-sign-in-with-twitter/ by "@dirtmind":https://twitter.com/dirtmind
+* "Twigel":http://www.wuestenigel.com/twigel/ by "@wuestenigel":https://twitter.com/wuestenigel
+* "Hawkee":http://www.hawkee.com/ by "@Hawkee":https://twitter.com/Hawkee
+* "Foller.me":http://foller.me/ by "@kovshenin":https://twitter.com/kovshenin
