@@ -17,6 +17,7 @@ h2. Community how tos
 * "Writing Your First Twitter Application with OAuth":http://www.snipe.net/2009/07/writing-your-first-twitter-application-with-oauth/ by "@snipeyhead":https://twitter.com/snipeyhead
 
 h2. Projects using TwitterOAuth
+* "Tweets of Warcraft":http://tweetsofwarcraft.com/ by "@TweetOfWarcraft":https://twitter.com/TweetOfWarcraft
 * "LoveHate":http://lvht.it/ by "@samvermette":https://twitter.com/samvermette
 * "Carrot Framework":http://www.carrot-framework.org/
 * "Elgg":http://elgg.com/ by "@elggdotcom":https://twitter.com/elggdotcom
