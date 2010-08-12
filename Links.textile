@@ -19,6 +19,7 @@ h2. Community how tos
 * "Writing Your First Twitter Application with OAuth":http://www.snipe.net/2009/07/writing-your-first-twitter-application-with-oauth/ by "@snipeyhead":https://twitter.com/snipeyhead
 
 h2. Projects using TwitterOAuth
+* "JustTweeting":http://joandsi.com/connect.php by "@ragabonds":https://twitter.com/ragabonds
 * "eBOT":http://github.com/ePirat/eBOT by "@ePirat":https://twitter.com/ePirat
 * "TweetBe.at":http://tweetbe.at/ by "@alexbosworth":https://twitter.com/alexbosworth
 * "JustTweeting":http://justtweeting.org.uk/ by "@simonpainter":https://twitter.com/simonpainter
