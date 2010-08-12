@@ -9,3 +9,4 @@ h2. Community HowTos
 h2. Projects using TwitterOAuth
 * "phpbb3 Sign in with twitter":http://dirtmind.wordpress.com/2009/07/21/phpbb3-sign-in-with-twitter/ by "@dirtmind":http://twitter.com/dirtmind
 * "Twigel":http://www.wuestenigel.com/twigel/ by "@wuestenigel":http://twitter.com/wuestenigel
+* "Hawkee":http://www.hawkee.com/ by "@Hawkee":http://twitter.com/Hawkee
