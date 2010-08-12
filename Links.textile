@@ -58,3 +58,4 @@ h2. Projects using TwitterOAuth
 * "Twigel":http://www.wuestenigel.com/twigel/ by "@wuestenigel":https://twitter.com/wuestenigel
 * "Hawkee":http://www.hawkee.com/ by "@Hawkee":https://twitter.com/Hawkee
 * "Foller.me":http://foller.me/ by "@kovshenin":https://twitter.com/kovshenin
+* "Reisgeschiedenis.nl (dutch)":http://www.reisgeschiedenis.nl/ by "@JannickBolten":https://twitter.com/JannickBolten
