@@ -13,6 +13,7 @@ h2. Community how tos
 * "Writing Your First Twitter Application with OAuth":http://www.snipe.net/2009/07/writing-your-first-twitter-application-with-oauth/ by "@snipeyhead":https://twitter.com/snipeyhead
 
 h2. Projects using TwitterOAuth
+* "Drag Tweets":http://www.dragtweets.com/ by "@dragtweets":https://twitter.com/dragtweets
 * "BuzzTweep":http://www.buzztweep.com/ by "@Ramanean":https://twitter.com/Ramanean
 * "FileSocial":http://filesocial.com by "@ideateca":https://twitter.com/ideateca
 * "sfTwitterAuthPlugin":http://www.symfony-project.org/plugins/sfTwitterAuthPlugin by "@tommybgoode":https://twitter.com/tommybgoode
