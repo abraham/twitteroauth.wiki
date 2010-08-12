@@ -4,7 +4,7 @@ h2. Official
 * "PHP":http://php.net
 
 h2. Community HowTos
-* "Switching to v2":http://kovshenin.com/archives/the-twitter-oauth-php-class-gets-even-better/ by "@kovshenin":http://twitter.com/kovshenin
+* "Switching to v2.x":http://kovshenin.com/archives/the-twitter-oauth-php-class-gets-even-better/ by "@kovshenin":http://twitter.com/kovshenin
 * "Fire Eagle PHP Walkthrough":http://fireeagle.yahoo.net/developer/documentation/php_walkthru by "@fireeagle":http://twitter.com/fireeagle
 * "PIN-based OAuth Using PHP":http://kovshenin.com/archives/twitter-api-pin-based-oauth-php/ by  "@kovshenin":http://twitter.com/kovshenin
 * "Automated Serverside Tweeting Using OAuth":http://kovshenin.com/archives/automatic-tweet-oauth/ by "@kovshenin":http://twitter.com/kovshenin
