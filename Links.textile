@@ -10,7 +10,7 @@ h2. Community HowTos
 
 h2. Projects using TwitterOAuth
 * "Shortlst":http://shortlst.com/ by "@icodemyownshit":http://twitter.com/icodemyownshit
-* "PHP Twitter API Library":http://tech.gtaero.net/code/twitter-api-library by "@Navarr":http://twitter.com/navarr
+* "simpleTAPI":http://tech.gtaero.net/code/twitter-api-library by "@Navarr":http://twitter.com/navarr
 * "TwCLI":http://twcli.koneko-chan.net/ by "@Navarr":http://twitter.com/navarr
 * "Awesome Lists":http://awesomeli.st by "@AwesomeLists":http://twitter.com/awesomelists
 * "PS3 Heroes":http://ps3heroes.com by "@dirk_olbertz":http://twitter.com/dirk_olbertz
