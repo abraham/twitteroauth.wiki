@@ -14,6 +14,7 @@ h2. Community HowTos
 h2. Projects using TwitterOAuth
 * "PHP-S100QlL":http://php-s100ql.sourceforge.jp/ by webmaster7777jp
 * "GPS Log":http://gpslogapp.com/ by "@GPSLog":http://twitter.com/gpslog
+* "Donate My Tweets":http://donatemytweets.com/ by "@lyleg":http://twitter.com/lyleg
 * "Kohana Module":http://github.com/antpaw/kohana_twitteroauth by "@antpaw":http://twitter.com/antpaw
 * "Tracly":http://trac.ly/ by "@sopppas":http://twitter.com/sopppas
 * "Shortlst":http://shortlst.com/ by "@icodemyownshit":http://twitter.com/icodemyownshit
