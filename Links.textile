@@ -17,6 +17,7 @@ h2. Community how tos
 * "Writing Your First Twitter Application with OAuth":http://www.snipe.net/2009/07/writing-your-first-twitter-application-with-oauth/ by "@snipeyhead":https://twitter.com/snipeyhead
 
 h2. Projects using TwitterOAuth
+* "LoveHate":http://lvht.it/ by "@":https://twitter.com/samvermette
 * "Carrot Framework":http://www.carrot-framework.org/
 * "Elgg":http://elgg.com/ by "@elggdotcom":https://twitter.com/elggdotcom
 * "Facebook, Twitter & Linkedin Status Update Application":http://thinkdiff.net/facebook/open-source-facebook-twitter-linkedin-status-update-application/ by "@mahmudahsan":https://twitter.com/mahmudahsan
