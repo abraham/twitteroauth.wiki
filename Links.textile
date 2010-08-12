@@ -9,6 +9,7 @@ h2. Community HowTos
 * "Writing Your First Twitter Application with OAuth":http://www.snipe.net/2009/07/writing-your-first-twitter-application-with-oauth/ by "@snipeyhead":http://twitter.com/snipeyhead
 
 h2. Projects using TwitterOAuth
+* "Tracly":http://trac.ly/ by "@sopppas":http://twitter.com/sopppas
 * "Shortlst":http://shortlst.com/ by "@icodemyownshit":http://twitter.com/icodemyownshit
 * "simpleTAPI":http://tech.gtaero.net/code/twitter-api-library by "@Navarr":http://twitter.com/navarr
 * "TwCLI":http://twcli.koneko-chan.net/ by "@Navarr":http://twitter.com/navarr
