@@ -10,6 +10,7 @@ h2. Community HowTos
 * "Writing Your First Twitter Application with OAuth":http://www.snipe.net/2009/07/writing-your-first-twitter-application-with-oauth/ by "@snipeyhead":http://twitter.com/snipeyhead
 
 h2. Projects using TwitterOAuth
+* "GPS Log":http://gpslogapp.com/ by "@GPSLog":http://twitter.com/gpslog
 * "Kohana Module":http://github.com/antpaw/kohana_twitteroauth by "@antpaw":http://twitter.com/antpaw
 * "Tracly":http://trac.ly/ by "@sopppas":http://twitter.com/sopppas
 * "Shortlst":http://shortlst.com/ by "@icodemyownshit":http://twitter.com/icodemyownshit
