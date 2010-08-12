@@ -13,6 +13,7 @@ h2. Community how tos
 * "Writing Your First Twitter Application with OAuth":http://www.snipe.net/2009/07/writing-your-first-twitter-application-with-oauth/ by "@snipeyhead":https://twitter.com/snipeyhead
 
 h2. Projects using TwitterOAuth
+* "ThinkTank":http://github.com/ginatrapani/thinktank by "@ThinkTankApp":https://twitter.com/thinktankapp
 * "Unfollowr":http://bobrik.name/unfollowr/ by "@unfollowr":https://twitter.com/unfollowr
 * "Drag Tweets":http://www.dragtweets.com/ by "@dragtweets":https://twitter.com/dragtweets
 * "BuzzTweep":http://www.buzztweep.com/ by "@Ramanean":https://twitter.com/Ramanean
