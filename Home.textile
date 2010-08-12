@@ -7,6 +7,6 @@ h2. Welcome to the TwitterOAuth wiki
 h3. Requiremens:
 * PHP 5.2.x
 * cURL
-* SSL support
+* OpenSSL
 * The example requires PHP sessions be enabled.
 ~Untested on other versions of PHP~
