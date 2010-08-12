@@ -1,4 +1,4 @@
 h2. Welcome to the TwitterOAuth wiki
 
 * Please read the [[documentation]]
-* Check out the [[links]]
+* See who is using TwitterOAuth and more: [[links]]
