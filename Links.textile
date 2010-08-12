@@ -9,6 +9,9 @@ h2. Community HowTos
 * "Writing Your First Twitter Application with OAuth":http://www.snipe.net/2009/07/writing-your-first-twitter-application-with-oauth/ by "@snipeyhead":http://twitter.com/snipeyhead
 
 h2. Projects using TwitterOAuth
+* "PHP Twitter API Library":http://tech.gtaero.net/code/twitter-api-library by "@Navarr":http://twitter.com/navarr
+* "TwCLI":http://twcli.koneko-chan.net/ by "@Navarr":http://twitter.com/navarr
+* "Awesome Lists":http://awesomeli.st by "@AwesomeLists":http://twitter.com/awesomelists
 * "PS3 Heroes":http://ps3heroes.com by "@dirk_olbertz":http://twitter.com/dirk_olbertz
 * "Brazen Careerist":http://www.brazencareerist.com by "@BrazenCareerist":http://twitter.com/brazencareerist
 * "HybridAuth":http://hybridauth.sourceforge.net/ by "@hybridAuth":http://twitter.com/hybridAuth
