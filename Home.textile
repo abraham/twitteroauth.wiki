@@ -1,3 +1,4 @@
-Welcome to the twitteroauth wiki!
+h2. Welcome to the TwitterOAuth wiki
 
-*Please read the [[documentation]]
+* Please read the [[documentation]]
+* Check out the [[links]]
