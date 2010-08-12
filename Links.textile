@@ -14,6 +14,7 @@ h2. Community how tos
 * "Writing Your First Twitter Application with OAuth":http://www.snipe.net/2009/07/writing-your-first-twitter-application-with-oauth/ by "@snipeyhead":https://twitter.com/snipeyhead
 
 h2. Projects using TwitterOAuth
+* "Unfollowers":http://www.unfollowers.com/ by "@TheUnfollowers":https://twitter.com/TheUnfollowers
 * "TweetyMail":http://tweetymail.com/ by "@anilchawla":https://twitter.com/anilchawla
 * "ThinkTank":http://github.com/ginatrapani/thinktank by "@ThinkTankApp":https://twitter.com/thinktankapp
 * "Unfollowr":http://bobrik.name/unfollowr/ by "@unfollowr":https://twitter.com/unfollowr
