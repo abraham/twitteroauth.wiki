@@ -12,6 +12,7 @@ h2. Community HowTos
 * "Writing Your First Twitter Application with OAuth":http://www.snipe.net/2009/07/writing-your-first-twitter-application-with-oauth/ by "@snipeyhead":http://twitter.com/snipeyhead
 
 h2. Projects using TwitterOAuth
+* "Tweet Blender WordPress Plugin":http://wordpress.org/extend/plugins/tweet-blender/ by "@tweetblender":http://twitter.com/tweetblender
 * "PHP-S100QlL":http://php-s100ql.sourceforge.jp/ by webmaster7777jp
 * "GPS Log":http://gpslogapp.com/ by "@GPSLog":http://twitter.com/gpslog
 * "Donate My Tweets":http://donatemytweets.com/ by "@lyleg":http://twitter.com/lyleg
