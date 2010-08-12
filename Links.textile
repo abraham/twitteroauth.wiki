@@ -19,6 +19,7 @@ h2. Community how tos
 * "Writing Your First Twitter Application with OAuth":http://www.snipe.net/2009/07/writing-your-first-twitter-application-with-oauth/ by "@snipeyhead":https://twitter.com/snipeyhead
 
 h2. Projects using TwitterOAuth
+* "JustTweeting":http://justtweeting.org.uk/ by "@simonpainter":https://twitter.com/simonpainter
 * "uTitle":http://www.rsc-ne-scotland.org.uk/mashe/2010/06/convergence-youtube-meets-twitter-in-timeline-commenting-of-youtube-videos-using-twitter-utitle/ by "@mhawksey":https://twitter.com/mhawksey
 * "PilatesPlus":http://www.pilatesplus.org.uk/ by "@bsutcliffe":https://twitter.com/bsutcliffe
 * "TwitQueue":http://twitqueue.com/ by "@gregschoen":https://twitter.com/gregschoen
