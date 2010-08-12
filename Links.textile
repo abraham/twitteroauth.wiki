@@ -5,6 +5,7 @@ h2. Official links
 * "@OAuthLib":https://twitter.com/oauthlib on Twitter
 
 h2. Community how tos
+* "MediaWiki Authentication Using Twitter and OAuth":http://blogs.ecs.soton.ac.uk/webteam/2010/04/13/254/ by the "University of Southhampton Web Team":http://blogs.ecs.soton.ac.uk/webteam/
 * "Making calls to the Twitter API using OAuth":http://typoclear.nl/?p=27
 * "7 Simple Steps to create Twitter Application":http://blog.svnlabs.com/2010/03/7-simple-steps-to-create-twitter-application/ by "@svnlabs":https://twitter.com/svnlabs
 * "Integrate Twitter Logins with MyBB":http://community.mybboard.net/thread-65544.html by "@OsvaldoRosado":https://twitter.com/OsvaldoRosado
