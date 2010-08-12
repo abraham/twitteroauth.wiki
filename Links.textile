@@ -5,7 +5,7 @@ h2. Official links
 * "@OAuthLib":https://twitter.com/oauthlib on Twitter
 
 h2. Community how tos
-* "Setting Up Twitter Bots with OAuth":http://masnun.com/blog/2010/04/30/setting-up-twitter-bots-with-oauth/ by "maSnun":https://twitter.com/maSnun
+* "Setting Up Twitter Bots with OAuth":http://masnun.com/blog/2010/04/30/setting-up-twitter-bots-with-oauth/ by "@maSnun":https://twitter.com/maSnun
 * "PHP for Beginners – Week 8 – Twitter status updater via PHP and jQuery":http://imod.co.za/2010/05/17/php-for-beginners-week-8-twitter-status-updater-via-php-and-jquery/ by "iMod":http://imod.co.za/
 * "MediaWiki Authentication Using Twitter and OAuth":http://blogs.ecs.soton.ac.uk/webteam/2010/04/13/254/ by the "University of Southhampton Web Team":http://blogs.ecs.soton.ac.uk/webteam/
 * "Making calls to the Twitter API using OAuth":http://typoclear.nl/?p=27
