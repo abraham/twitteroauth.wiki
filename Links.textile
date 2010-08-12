@@ -49,7 +49,7 @@ h2. Projects using TwitterOAuth
 * "simpleTAPI":http://tech.gtaero.net/code/twitter-api-library by "@Navarr":https://twitter.com/navarr
 * "TwCLI":http://twcli.koneko-chan.net/ by "@Navarr":https://twitter.com/navarr
 * "Awesome Lists":http://awesomeli.st by "@AwesomeLists":https://twitter.com/awesomelists
-* "PS3 Heroes":http://ps3heroes.com by "@dirk_olbertz":https://twitter.com/dirk_olbertz
+* "PS3 Heroes":http://ps3heroes.com by "@ps3heroes":https://twitter.com/ps3heroes
 * "Brazen Careerist":http://www.brazencareerist.com by "@BrazenCareerist":https://twitter.com/brazencareerist
 * "HybridAuth":http://hybridauth.sourceforge.net/ by "@hybridAuth":https://twitter.com/hybridAuth
 * "HabboWiki":http://habbowiki.org by "@hintswen":https://twitter.com/hintswen
