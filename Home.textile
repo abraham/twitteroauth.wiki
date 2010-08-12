@@ -2,3 +2,10 @@ h2. Welcome to the TwitterOAuth wiki
 
 * Please read the [[documentation]].
 * See who is using TwitterOAuth and more on the [[links]] page.
+
+
+h3. Requiremens:
+* PHP 5.2.x
+* cURL
+* SSL support
+~Untested on other versions of PHP~
