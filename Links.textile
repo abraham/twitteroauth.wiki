@@ -17,6 +17,7 @@ h2. Community how tos
 * "Writing Your First Twitter Application with OAuth":http://www.snipe.net/2009/07/writing-your-first-twitter-application-with-oauth/ by "@snipeyhead":https://twitter.com/snipeyhead
 
 h2. Projects using TwitterOAuth
+* "TwitQueue":http://twitqueue.com/ by "@gregschoen":https://twitter.com/gregschoen
 * "TweetMy311":http://tweetmy311.org/ by "@mheadd":https://twitter.com/mheadd
 * "Twip":http://code.google.com/p/twip/
 * "Tweets of Warcraft":http://tweetsofwarcraft.com/ by "@TweetOfWarcraft":https://twitter.com/TweetOfWarcraft
