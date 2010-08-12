@@ -1,0 +1,7 @@
+h2. Official
+* "Twitter API Wiki":http://apiwiki.twitter.com
+* "OAuth":http://oauth.net
+
+h2. Community HowTos
+* "Automated Serverside Tweeting Using OAuth":http://kovshenin.com/archives/automatic-tweet-oauth/ by "@kovshenin":http://twitter.com/kovshenin
+* "Writing Your First Twitter Application with OAuth":http://www.snipe.net/2009/07/writing-your-first-twitter-application-with-oauth/ by "@snipeyhead":http://twitter.com/snipeyhead
