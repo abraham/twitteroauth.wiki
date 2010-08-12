@@ -5,6 +5,7 @@ h2. Official links
 * "@OAuthLib":https://twitter.com/oauthlib on Twitter
 
 h2. Community how tos
+* "7 Simple Steps to create Twitter Application":http://blog.svnlabs.com/2010/03/7-simple-steps-to-create-twitter-application/ by "@svnlabs":https://twitter.com/svnlabs
 * "Integrate Twitter Logins with MyBB":http://community.mybboard.net/thread-65544.html by "@OsvaldoRosado":https://twitter.com/OsvaldoRosado
 * "How To: PHP OAuth Twitter":http://blog.evandavey.com/2010/02/how-to-php-oauth-twitter.html by "@ewandaley":https://twitter.com/ewandaley
 * "Switching to v2.x":http://kovshenin.com/archives/the-twitter-oauth-php-class-gets-even-better/ by "@kovshenin":https://twitter.com/kovshenin
