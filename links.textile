@@ -2,7 +2,7 @@ h2. Official links
 * "Twitter API Wiki":http://apiwiki.twitter.com
 * "OAuth":http://oauth.net
 * "PHP":http://php.net
-* "@OAuthLib":https://twitter.com/oauthlib on Twitter
+* @[[OAuthLib|https://twitter.com/oauthlib]] on Twitter
 
 h2. Community how tos
 * "Auto Tweet from phpBB":http://www.phpbb.com/community/viewtopic.php?f=72&t=2103100#p12860163 by "@fsans":https://twitter.com/fsans
