@@ -1,5 +1,5 @@
 h2. Official links
-* "Twitter API Wiki":http://apiwiki.twitter.com
+* "Twitter API Documentation":http://dev.twitter.com
 * "OAuth":http://oauth.net
 * "PHP":http://php.net
 * @[[OAuthLib|https://twitter.com/oauthlib]] on Twitter
