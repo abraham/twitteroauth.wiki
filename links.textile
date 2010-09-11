@@ -5,6 +5,7 @@ h2. Official links
 * "@OAuthLib":https://twitter.com/oauthlib on Twitter
 
 h2. Community how tos
+* "How to Authenticate Users With Twitter OAuth":http://net.tutsplus.com/tutorials/php/how-to-authenticate-users-with-twitter-oauth/ by "@nettuts":https://twitter.com/nettuts
 * "PHP: Integrating Twitter to Your Site":http://blog.hboaventura.com/php-integrando-o-twitter-ao-seu-site-%E2%80%93-parte-3-agora-com-oauth/ ("translated":http://translate.google.com/translate?u=http://blog.hboaventura.com/php-integrando-o-twitter-ao-seu-site-%25E2%2580%2593-parte-3-agora-com-oauth/&sl=auto) by "@kidh0":https://twitter.com/kidh0
 * "Single OAuth Token Tutorial":http://blog.atgp.nl/index.php?id=67 ("translated":http://translate.google.com/translate?u=http://blog.atgp.nl/index.php%3Fid%3D67&sl=auto) by "@webchunks":https://twitter.com/webchunks
 * "Setting Up Twitter Bots with OAuth":http://masnun.com/blog/2010/04/30/setting-up-twitter-bots-with-oauth/ by "@maSnun":https://twitter.com/maSnun
