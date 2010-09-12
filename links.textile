@@ -5,7 +5,7 @@ h2. Official links
 * @[[OAuthLib|https://twitter.com/oauthlib]] on Twitter
 
 h2. Community how tos
-* [[Twitter, OAuth and Geotagging|http://blog.atgp.nl/index.php?id=106]]
+* [[Twitter, OAuth and Geotagging|http://blog.atgp.nl/index.php?id=106]] by @[[webchunks|https://twitter.com/webchunks]]
 * "Auto Tweet from phpBB":http://www.phpbb.com/community/viewtopic.php?f=72&t=2103100#p12860163 by "@fsans":https://twitter.com/fsans
 * "How to Authenticate Users With Twitter OAuth":http://net.tutsplus.com/tutorials/php/how-to-authenticate-users-with-twitter-oauth/ by "@nettuts":https://twitter.com/nettuts
 * "PHP: Integrating Twitter to Your Site":http://blog.hboaventura.com/php-integrando-o-twitter-ao-seu-site-%E2%80%93-parte-3-agora-com-oauth/ ("translated":http://translate.google.com/translate?u=http://blog.hboaventura.com/php-integrando-o-twitter-ao-seu-site-%25E2%2580%2593-parte-3-agora-com-oauth/&sl=auto) by "@kidh0":https://twitter.com/kidh0
