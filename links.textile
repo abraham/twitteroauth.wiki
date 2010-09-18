@@ -77,3 +77,6 @@ h2. Projects using TwitterOAuth
 * "Foller.me":http://foller.me/ by "@kovshenin":https://twitter.com/kovshenin
 * "Reisgeschiedenis.nl (dutch)":http://www.reisgeschiedenis.nl/ by "@JannickBolten":https://twitter.com/JannickBolten
 * "phpMyFAQ 2.7":http://www.phpmyfaq.de/ by "@ThorstenRinne":https://twitter.com/ThorstenRinne
+
+h2. Libraries based on TwitterOAuth
+* "FacebookOAuth":http://github.com/Zae/FacebookOAuth by "PolarZoe":https://twitter.com/PolarZoe
