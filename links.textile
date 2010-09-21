@@ -5,7 +5,6 @@ h2. Official Links
 * @[[OAuthLib|https://twitter.com/oauthlib]] on Twitter
 
 h2. Community Guides
-* [[Twitter, OAuth and Geotagging|http://blog.atgp.nl/index.php?id=106]] by @[[webchunks|https://twitter.com/webchunks]]
 * [[Quick walkthrough of implementing Twitter OAuth|http://culturedsecurity.com/twitter-oauth/]] by [[Fred Wilson|http://culturedsecurity.com]]
 * [[Twitter, OAuth and Geotagging|http://blog.atgp.nl/index.php?id=106]] by @[[webchunks|https://twitter.com/webchunks]]
 * "Auto Tweet from phpBB":http://www.phpbb.com/community/viewtopic.php?f=72&t=2103100#p12860163 by "@fsans":https://twitter.com/fsans
@@ -26,6 +25,7 @@ h2. Community Guides
 * "Writing Your First Twitter Application with OAuth":http://www.snipe.net/2009/07/writing-your-first-twitter-application-with-oauth/ by "@snipeyhead":https://twitter.com/snipeyhead
 
 h2. Projects using TwitterOAuth
+* [[Twit-and-Run|http://blog.atgp.nl/index.php?id=94]] by @[[webchunks|https://twitter.com/webchunks]]
 * "Helvetitweet":http://helvetitweet.com/ by "@suth":https://twitter.com/suth
 * "Twitter OAuth Helper":http://github.com/ndejong/twitteroauth-helper by "Nicholas Dejong":http://www.nicholasdejong.com/
 * "JustTweeting":http://joandsi.com/connect.php by "@ragabonds":https://twitter.com/ragabonds
