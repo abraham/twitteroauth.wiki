@@ -4,7 +4,7 @@ h2. Official Links
 * "PHP":http://php.net
 * @[[OAuthLib|https://twitter.com/oauthlib]] on Twitter
 
-h2. Community Guids
+h2. Community Guides
 * [[Twitter, OAuth and Geotagging|http://blog.atgp.nl/index.php?id=106]] by @[[webchunks|https://twitter.com/webchunks]]
 * [[Quick walkthrough of implementing Twitter OAuth|http://culturedsecurity.com/twitter-oauth/]] by [[Fred Wilson|http://culturedsecurity.com]]
 * [[Twitter, OAuth and Geotagging|http://blog.atgp.nl/index.php?id=106]] by @[[webchunks|https://twitter.com/webchunks]]
