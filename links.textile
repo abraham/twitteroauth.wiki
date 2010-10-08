@@ -5,6 +5,7 @@ h2. Official Links
 * @[[OAuthLib|https://twitter.com/oauthlib]] on Twitter
 
 h2. Community Guides
+* [[Twitter OAuth Geo tagged tweets|http://php-mysql.develop.sitefrost.com/blog/2010/10/07/twitter-oauth-geo-tagged-tweets/]] by @[[mikearnol|https://twitter.com/#!/mikearnol]]
 * [[Quick walkthrough of implementing Twitter OAuth|http://shiflett.org/blog/2010/sep/twitter-oauth]] by @[[Shiflett|https://twitter.com/Shiflett]]
 * [[Create Your Own Automated Twitter Robot in PHP|http://www.scribd.com/doc/37779916/Create-Your-Own-Automated-Twitter-Robot-in-PHP]] by @[[PrabhasGupte|https://twitter.com/PrabhasGupte]]
 * [[Twitter, OAuth and Geotagging|http://blog.atgp.nl/index.php?id=106]] by @[[webchunks|https://twitter.com/webchunks]]
