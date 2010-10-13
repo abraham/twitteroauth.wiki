@@ -4,6 +4,9 @@ h2. Official Links
 * "PHP":http://php.net
 * @[[OAuthLib|https://twitter.com/oauthlib]] on Twitter
 
+h2. Presentations
+* [[Sign In With Twitter |http://www.slideshare.net/vasanthgvk/signin-with-twitter]] by @[[vasanthgvk|https://twitter.com/#!/vasanthgvk]]
+
 h2. Community Guides
 * [[Twitter Bot using Oauth|http://www.edwardhotchkiss.com/blog/twitter-bot-using-oauth/]] by @[[edwardhotchkiss|https://twitter.com/#!/edwardhotchkiss]]
 * [[Writing PHP Application Using oAuth Twitter API|http://teeky.org/web-development/writing-php-application-using-oauth-twitter-api/]]
