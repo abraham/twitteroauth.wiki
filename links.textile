@@ -8,6 +8,8 @@ h2. Presentations
 * [[Sign In With Twitter |http://www.slideshare.net/vasanthgvk/signin-with-twitter]] by @[[vasanthgvk|https://twitter.com/#!/vasanthgvk]]
 
 h2. Community Guides
+* [[OAuth for PHP Twitter Apps, Part 2|http://articles.sitepoint.com/article/oauth-for-php-twitter-apps-part-2]] by @[[rajdeut|https://twitter.com/#!/rajdeut]]
+* [[OAuth for PHP Twitter Apps, Part 1|http://articles.sitepoint.com/article/oauth-for-php-twitter-apps-part-1]] by @[[rajdeut|https://twitter.com/#!/rajdeut]]
 * [[Twitter Bot using Oauth|http://www.edwardhotchkiss.com/blog/twitter-bot-using-oauth/]] by @[[edwardhotchkiss|https://twitter.com/#!/edwardhotchkiss]]
 * [[Writing PHP Application Using oAuth Twitter API|http://teeky.org/web-development/writing-php-application-using-oauth-twitter-api/]]
 * [[Twitter OAuth Geo tagged tweets|http://php-mysql.develop.sitefrost.com/blog/2010/10/07/twitter-oauth-geo-tagged-tweets/]] by @[[mikearnol|https://twitter.com/#!/mikearnol]]
