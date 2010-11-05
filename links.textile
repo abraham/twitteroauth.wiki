@@ -34,6 +34,7 @@ h2. Community Guides
 * "Writing Your First Twitter Application with OAuth":http://www.snipe.net/2009/07/writing-your-first-twitter-application-with-oauth/ by "@snipeyhead":https://twitter.com/snipeyhead
 
 h2. Projects using TwitterOAuth
+* [[KinTweet|http://www.kintweet.com/]] by @[[raegar|https://twitter.com/#!/raegar]]
 * [[Simple oAuth Twitter plugin for Symfony|http://blog.baddog.net.au/sonius/steve-sonius/simple-oauth-twitter-plugin-for-symfony/]] by @[[sydneybaddog|https://twitter.com/#!/sydneybaddog]]
 * [[PHP Retweeter|http://github.com/mikesoares/php_retweeter/]] by @[[gamehead200|https://twitter.com/#!/gamehead200]]
 * [[Streakly|http://streak.ly]] by @[[kylebragger|https://twitter.com/#!/kylebragger]]
