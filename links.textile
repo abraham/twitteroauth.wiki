@@ -8,6 +8,7 @@ h2. Presentations
 * [[Sign In With Twitter |http://www.slideshare.net/vasanthgvk/signin-with-twitter]] by @[[vasanthgvk|https://twitter.com/#!/vasanthgvk]]
 
 h2. Community Guides
+* [[How to integrate Twitter and Facebook OAuth|http://www.ferdychristant.com/blog//archive/DOMM-8B5JTP]] by @[[fchristant|https://twitter.com/#!/fchristant]]
 * [[OAuth for PHP Twitter Apps, Part 2|http://articles.sitepoint.com/article/oauth-for-php-twitter-apps-part-2]] by @[[rajdeut|https://twitter.com/#!/rajdeut]]
 * [[OAuth for PHP Twitter Apps, Part 1|http://articles.sitepoint.com/article/oauth-for-php-twitter-apps-part-1]] by @[[rajdeut|https://twitter.com/#!/rajdeut]]
 * [[Twitter Bot using Oauth|http://www.edwardhotchkiss.com/blog/twitter-bot-using-oauth/]] by @[[edwardhotchkiss|https://twitter.com/#!/edwardhotchkiss]]
@@ -34,6 +35,7 @@ h2. Community Guides
 * "Writing Your First Twitter Application with OAuth":http://www.snipe.net/2009/07/writing-your-first-twitter-application-with-oauth/ by "@snipeyhead":https://twitter.com/snipeyhead
 
 h2. Projects using TwitterOAuth
+* [[JungleDragon|http://www.jungledragon.com/]] by @[[fchristant|https://twitter.com/#!/fchristant]]
 * [[Philognosie|http://www.philognosie.net/]] by @[[petrasuetterlin|https://twitter.com/#!/petrasuetterlin]]
 * [[Gärtner Schobners Gartentipps für Gartenarbeiten|http://www.gartenpflege-tipps.de/]] by @[[petrasuetterlin|https://twitter.com/#!/petrasuetterlin]]
 * [[Einladung in die Witzeseite Lachsalven.de|http://www.lachsalven.de/]] by @[[petrasuetterlin|https://twitter.com/#!/petrasuetterlin]]
