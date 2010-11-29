@@ -8,6 +8,7 @@ h2. Presentations
 * [[Sign In With Twitter |http://www.slideshare.net/vasanthgvk/signin-with-twitter]] by @[[vasanthgvk|https://twitter.com/#!/vasanthgvk]]
 
 h2. Community Guides
+* [[Geotagging and Twitter|http://www.flashbyz.com/blog/geotagging-and-twitter/]] by @[[webchunks|https://twitter.com/#!/webchunks]]
 * [[How to integrate Twitter and Facebook OAuth|http://www.ferdychristant.com/blog//archive/DOMM-8B5JTP]] by @[[fchristant|https://twitter.com/#!/fchristant]]
 * [[OAuth for PHP Twitter Apps, Part 2|http://articles.sitepoint.com/article/oauth-for-php-twitter-apps-part-2]] by @[[rajdeut|https://twitter.com/#!/rajdeut]]
 * [[OAuth for PHP Twitter Apps, Part 1|http://articles.sitepoint.com/article/oauth-for-php-twitter-apps-part-1]] by @[[rajdeut|https://twitter.com/#!/rajdeut]]
