@@ -18,22 +18,22 @@ h2. Community Guides
 * [[Quick walkthrough of implementing Twitter OAuth|http://shiflett.org/blog/2010/sep/twitter-oauth]] by @[[Shiflett|https://twitter.com/Shiflett]]
 * [[Create Your Own Automated Twitter Robot in PHP|http://www.scribd.com/doc/37779916/Create-Your-Own-Automated-Twitter-Robot-in-PHP]] by @[[PrabhasGupte|https://twitter.com/PrabhasGupte]]
 * [[Twitter, OAuth and Geotagging|http://blog.atgp.nl/index.php?id=106]] by @[[webchunks|https://twitter.com/webchunks]]
-* "Auto Tweet from phpBB":http://www.phpbb.com/community/viewtopic.php?f=72&t=2103100#p12860163 by "@fsans":https://twitter.com/fsans
-* "How to Authenticate Users With Twitter OAuth":http://net.tutsplus.com/tutorials/php/how-to-authenticate-users-with-twitter-oauth/ by "@nettuts":https://twitter.com/nettuts
-* "PHP: Integrating Twitter to Your Site":http://blog.hboaventura.com/php-integrando-o-twitter-ao-seu-site-%E2%80%93-parte-3-agora-com-oauth/ ("translated":http://translate.google.com/translate?u=http://blog.hboaventura.com/php-integrando-o-twitter-ao-seu-site-%25E2%2580%2593-parte-3-agora-com-oauth/&sl=auto) by "@kidh0":https://twitter.com/kidh0
-* "Single OAuth Token Tutorial":http://blog.atgp.nl/index.php?id=67 ("translated":http://translate.google.com/translate?u=http://blog.atgp.nl/index.php%3Fid%3D67&sl=auto) by "@webchunks":https://twitter.com/webchunks
-* "Setting Up Twitter Bots with OAuth":http://masnun.com/blog/2010/04/30/setting-up-twitter-bots-with-oauth/ by "@maSnun":https://twitter.com/maSnun
+* "Auto Tweet from phpBB":http://www.phpbb.com/community/viewtopic.php?f=72&t=2103100#p12860163 by @[[fsans|https://twitter.com/fsans]]
+* "How to Authenticate Users With Twitter OAuth":http://net.tutsplus.com/tutorials/php/how-to-authenticate-users-with-twitter-oauth/ by @[[nettuts|https://twitter.com/nettuts]]
+* "PHP: Integrating Twitter to Your Site":http://blog.hboaventura.com/php-integrando-o-twitter-ao-seu-site-%E2%80%93-parte-3-agora-com-oauth/ ("translated":http://translate.google.com/translate?u=http://blog.hboaventura.com/php-integrando-o-twitter-ao-seu-site-%25E2%2580%2593-parte-3-agora-com-oauth/&sl=auto) by @[[kidh0|https://twitter.com/kidh0]]
+* "Single OAuth Token Tutorial":http://blog.atgp.nl/index.php?id=67 ("translated":http://translate.google.com/translate?u=http://blog.atgp.nl/index.php%3Fid%3D67&sl=auto) by @[[webchunks|https://twitter.com/webchunks]]
+* "Setting Up Twitter Bots with OAuth":http://masnun.com/blog/2010/04/30/setting-up-twitter-bots-with-oauth/ by @[[maSnun|https://twitter.com/maSnun]]
 * "PHP for Beginners – Week 8 – Twitter status updater via PHP and jQuery":http://imod.co.za/2010/05/17/php-for-beginners-week-8-twitter-status-updater-via-php-and-jquery/ by "iMod":http://imod.co.za/
 * "MediaWiki Authentication Using Twitter and OAuth":http://blogs.ecs.soton.ac.uk/webteam/2010/04/13/254/ by the "University of Southhampton Web Team":http://blogs.ecs.soton.ac.uk/webteam/
 * "Making calls to the Twitter API using OAuth":http://typoclear.nl/?p=27
-* "7 Simple Steps to create Twitter Application":http://blog.svnlabs.com/2010/03/7-simple-steps-to-create-twitter-application/ by "@svnlabs":https://twitter.com/svnlabs
-* "Integrate Twitter Logins with MyBB":http://community.mybboard.net/thread-65544.html by "@OsvaldoRosado":https://twitter.com/OsvaldoRosado
-* "How To: PHP OAuth Twitter":http://blog.evandavey.com/2010/02/how-to-php-oauth-twitter.html by "@ewandaley":https://twitter.com/ewandaley
-* "Switching to v2.x":http://kovshenin.com/archives/the-twitter-oauth-php-class-gets-even-better/ by "@kovshenin":https://twitter.com/kovshenin
-* "Fire Eagle PHP Walkthrough":http://fireeagle.yahoo.net/developer/documentation/php_walkthru by "@fireeagle":https://twitter.com/fireeagle
-* "PIN-based OAuth Using PHP":http://kovshenin.com/archives/twitter-api-pin-based-oauth-php/ by  "@kovshenin":https://twitter.com/kovshenin
-* "Automated Serverside Tweeting Using OAuth":http://kovshenin.com/archives/automatic-tweet-oauth/ by "@kovshenin":https://twitter.com/kovshenin
-* "Writing Your First Twitter Application with OAuth":http://www.snipe.net/2009/07/writing-your-first-twitter-application-with-oauth/ by "@snipeyhead":https://twitter.com/snipeyhead
+* "7 Simple Steps to create Twitter Application":http://blog.svnlabs.com/2010/03/7-simple-steps-to-create-twitter-application/ by @[[svnlabs|https://twitter.com/svnlabs]]
+* "Integrate Twitter Logins with MyBB":http://community.mybboard.net/thread-65544.html by @[[OsvaldoRosado|https://twitter.com/OsvaldoRosado]]
+* "How To: PHP OAuth Twitter":http://blog.evandavey.com/2010/02/how-to-php-oauth-twitter.html by @[[ewandaley|https://twitter.com/ewandaley]]
+* "Switching to v2.x":http://kovshenin.com/archives/the-twitter-oauth-php-class-gets-even-better/ by @[[kovshenin|https://twitter.com/kovshenin]]
+* "Fire Eagle PHP Walkthrough":http://fireeagle.yahoo.net/developer/documentation/php_walkthru by @[[fireeagle|https://twitter.com/fireeagle]]
+* "PIN-based OAuth Using PHP":http://kovshenin.com/archives/twitter-api-pin-based-oauth-php/ by  @[[kovshenin|https://twitter.com/kovshenin]]
+* "Automated Serverside Tweeting Using OAuth":http://kovshenin.com/archives/automatic-tweet-oauth/ by @[[kovshenin|https://twitter.com/kovshenin]]
+* "Writing Your First Twitter Application with OAuth":http://www.snipe.net/2009/07/writing-your-first-twitter-application-with-oauth/ by @[[snipeyhead|https://twitter.com/snipeyhead]]
 
 h2. Projects using TwitterOAuth
 * [[JungleDragon|http://www.jungledragon.com/]] by @[[fchristant|https://twitter.com/#!/fchristant]]
@@ -49,58 +49,58 @@ h2. Projects using TwitterOAuth
 * [[Elgg|http://elgg.org]] by @[[elgg|https://twitter.com/elgg]]
 * [[Storytlr|http://storytlr.org]] by @[[storytlr|https://twitter.com/storytlr]]
 * [[Twit-and-Run|http://blog.atgp.nl/index.php?id=94]] by @[[webchunks|https://twitter.com/webchunks]]
-* "Helvetitweet":http://helvetitweet.com/ by "@suth":https://twitter.com/suth
+* "Helvetitweet":http://helvetitweet.com/ by @[[suth|https://twitter.com/suth]]
 * "Twitter OAuth Helper":http://github.com/ndejong/twitteroauth-helper by "Nicholas Dejong":http://www.nicholasdejong.com/
-* "JustTweeting":http://joandsi.com/connect.php by "@ragabonds":https://twitter.com/ragabonds
-* "eBOT":http://github.com/ePirat/eBOT by "@ePirat":https://twitter.com/ePirat
-* "TweetBe.at":http://tweetbe.at/ by "@alexbosworth":https://twitter.com/alexbosworth
-* "JustTweeting":http://justtweeting.org.uk/ by "@simonpainter":https://twitter.com/simonpainter
-* "uTitle":http://www.rsc-ne-scotland.org.uk/mashe/2010/06/convergence-youtube-meets-twitter-in-timeline-commenting-of-youtube-videos-using-twitter-utitle/ by "@mhawksey":https://twitter.com/mhawksey
-* "PilatesPlus":http://www.pilatesplus.org.uk/ by "@bsutcliffe":https://twitter.com/bsutcliffe
-* "TwitQueue":http://twitqueue.com/ by "@gregschoen":https://twitter.com/gregschoen
-* "TweetMy311":http://tweetmy311.org/ by "@mheadd":https://twitter.com/mheadd
+* "JustTweeting":http://joandsi.com/connect.php by @[[ragabonds|https://twitter.com/ragabonds]]
+* "eBOT":http://github.com/ePirat/eBOT by @[[ePirat|https://twitter.com/ePirat]]
+* "TweetBe.at":http://tweetbe.at/ by @[[alexbosworth|https://twitter.com/alexbosworth]]
+* "JustTweeting":http://justtweeting.org.uk/ by @[[simonpainter|https://twitter.com/simonpainter]]
+* "uTitle":http://www.rsc-ne-scotland.org.uk/mashe/2010/06/convergence-youtube-meets-twitter-in-timeline-commenting-of-youtube-videos-using-twitter-utitle/ by @[[mhawksey|https://twitter.com/mhawksey]]
+* "PilatesPlus":http://www.pilatesplus.org.uk/ by @[[bsutcliffe|https://twitter.com/bsutcliffe]]
+* "TwitQueue":http://twitqueue.com/ by @[[gregschoen|https://twitter.com/gregschoen]]
+* "TweetMy311":http://tweetmy311.org/ by @[[mheadd|https://twitter.com/mheadd]]
 * "Twip":http://code.google.com/p/twip/
-* "Tweets of Warcraft":http://tweetsofwarcraft.com/ by "@TweetOfWarcraft":https://twitter.com/TweetOfWarcraft
-* "LoveHate":http://lvht.it/ by "@samvermette":https://twitter.com/samvermette
+* "Tweets of Warcraft":http://tweetsofwarcraft.com/ by @[[TweetOfWarcraft|https://twitter.com/TweetOfWarcraft]]
+* "LoveHate":http://lvht.it/ by @[[samvermette|https://twitter.com/samvermette]]
 * "Carrot Framework":http://www.carrot-framework.org/
-* "Elgg":http://elgg.com/ by "@elggdotcom":https://twitter.com/elggdotcom
-* "Facebook, Twitter & Linkedin Status Update Application":http://thinkdiff.net/facebook/open-source-facebook-twitter-linkedin-status-update-application/ by "@mahmudahsan":https://twitter.com/mahmudahsan
-* "twitteroauthexample":http://github.com/petewarden/twitteroauthexample by "@petewarden":https://twitter.com/petewarden
-* "Twitese":http://code.google.com/p/twitese/ by "@bang590":https://twitter.com/bang590
-* "Simple Twitter Connect":http://wordpress.org/extend/plugins/simple-twitter-connect/ by "@ottodestruct":https://twitter.com/ottodestruct
-* "Unfollowers":http://www.unfollowers.com/ by "@TheUnfollowers":https://twitter.com/TheUnfollowers
-* "TweetyMail":http://tweetymail.com/ by "@anilchawla":https://twitter.com/anilchawla
-* "ThinkTank":http://github.com/ginatrapani/thinktank by "@ThinkTankApp":https://twitter.com/thinktankapp
-* "Unfollowr":http://bobrik.name/unfollowr/ by "@unfollowr":https://twitter.com/unfollowr
-* "Drag Tweets":http://www.dragtweets.com/ by "@dragtweets":https://twitter.com/dragtweets
-* "BuzzTweep":http://www.buzztweep.com/ by "@Ramanean":https://twitter.com/Ramanean
-* "FileSocial":http://filesocial.com by "@ideateca":https://twitter.com/ideateca
-* "sfTwitterAuthPlugin":http://www.symfony-project.org/plugins/sfTwitterAuthPlugin by "@tommybgoode":https://twitter.com/tommybgoode
-* "Chirplace":http://chirplace.com by "@Chirplace":https://twitter.com/chirplace
-* "FavorLists":http://favorlists.com by "@haideralmosawi":https://twitter.com/haideralmosawi
-* "GeoDeals":http://bokudeals.com by "@c2theg":https://twitter.com/c2theg
+* "Elgg":http://elgg.com/ by @[[elggdotcom|https://twitter.com/elggdotcom]]
+* "Facebook, Twitter & Linkedin Status Update Application":http://thinkdiff.net/facebook/open-source-facebook-twitter-linkedin-status-update-application/ by @[[mahmudahsan|https://twitter.com/mahmudahsan]]
+* "twitteroauthexample":http://github.com/petewarden/twitteroauthexample by @[[petewarden|https://twitter.com/petewarden]]
+* "Twitese":http://code.google.com/p/twitese/ by @[[bang590|https://twitter.com/bang590]]
+* "Simple Twitter Connect":http://wordpress.org/extend/plugins/simple-twitter-connect/ by @[[ottodestruct|https://twitter.com/ottodestruct]]
+* "Unfollowers":http://www.unfollowers.com/ by @[[TheUnfollowers|https://twitter.com/TheUnfollowers]]
+* "TweetyMail":http://tweetymail.com/ by @[[anilchawla|https://twitter.com/anilchawla]]
+* "ThinkTank":http://github.com/ginatrapani/thinktank by @[[ThinkTankApp|https://twitter.com/thinktankapp]]
+* "Unfollowr":http://bobrik.name/unfollowr/ by @[[unfollowr|https://twitter.com/unfollowr]]
+* "Drag Tweets":http://www.dragtweets.com/ by @[[dragtweets|https://twitter.com/dragtweets]]
+* "BuzzTweep":http://www.buzztweep.com/ by @[[Ramanean|https://twitter.com/Ramanean]]
+* "FileSocial":http://filesocial.com by @[[ideateca|https://twitter.com/ideateca]]
+* "sfTwitterAuthPlugin":http://www.symfony-project.org/plugins/sfTwitterAuthPlugin by @[[tommybgoode|https://twitter.com/tommybgoode]]
+* "Chirplace":http://chirplace.com by @[[Chirplace|https://twitter.com/chirplace]]
+* "FavorLists":http://favorlists.com by @[[haideralmosawi|https://twitter.com/haideralmosawi]]
+* "GeoDeals":http://bokudeals.com by @[[c2theg|https://twitter.com/c2theg]]
 * "vBulletin Tweet Poster":http://www.vbulletin.org/forum/showthread.php?t=216346 by "Milad":http://www.vbulletin.org/forum/member.php?u=82891
-* "Tweet Blender WordPress Plugin":http://wordpress.org/extend/plugins/tweet-blender/ by "@tweetblender":https://twitter.com/tweetblender
+* "Tweet Blender WordPress Plugin":http://wordpress.org/extend/plugins/tweet-blender/ by @[[tweetblender|https://twitter.com/tweetblender]]
 * "PHP-S100QlL":http://php-s100ql.sourceforge.jp/ by "webmaster7777jp":http://sourceforge.jp/users/webmaster7777jp/
-* "GPS Log":http://gpslogapp.com/ by "@GPSLog":https://twitter.com/gpslog
-* "Donate My Tweets":http://donatemytweets.com/ by "@lyleg":https://twitter.com/lyleg
-* "Kohana Module":http://github.com/antpaw/kohana_twitteroauth by "@antpaw":https://twitter.com/antpaw
-* "Tracly":http://trac.ly/ by "@sopppas":https://twitter.com/sopppas
-* "Shortlst":http://shortlst.com/ by "@icodemyownshit":https://twitter.com/icodemyownshit
-* "simpleTAPI":http://tech.gtaero.net/code/twitter-api-library by "@Navarr":https://twitter.com/navarr
-* "TwCLI":http://twcli.koneko-chan.net/ by "@Navarr":https://twitter.com/navarr
-* "Awesome Lists":http://awesomeli.st by "@AwesomeLists":https://twitter.com/awesomelists
-* "PS3 Heroes":http://ps3heroes.com by "@ps3heroes":https://twitter.com/ps3heroes
-* "Brazen Careerist":http://www.brazencareerist.com by "@BrazenCareerist":https://twitter.com/brazencareerist
-* "HybridAuth":http://hybridauth.sourceforge.net/ by "@hybridAuth":https://twitter.com/hybridAuth
-* "HabboWiki":http://habbowiki.org by "@hintswen":https://twitter.com/hintswen
-* "Thingfo":http://www.thingfo.com by "@thingfo":https://twitter.com/thingfo
-* "phpbb3 Sign in with twitter":http://dirtmind.wordpress.com/2009/07/21/phpbb3-sign-in-with-twitter/ by "@dirtmind":https://twitter.com/dirtmind
-* "Twigel":http://www.wuestenigel.com/twigel/ by "@wuestenigel":https://twitter.com/wuestenigel
-* "Hawkee":http://www.hawkee.com/ by "@Hawkee":https://twitter.com/Hawkee
-* "Foller.me":http://foller.me/ by "@kovshenin":https://twitter.com/kovshenin
-* "Reisgeschiedenis.nl (dutch)":http://www.reisgeschiedenis.nl/ by "@JannickBolten":https://twitter.com/JannickBolten
-* "phpMyFAQ 2.7":http://www.phpmyfaq.de/ by "@ThorstenRinne":https://twitter.com/ThorstenRinne
+* "GPS Log":http://gpslogapp.com/ by @[[GPSLog|https://twitter.com/gpslog]]
+* "Donate My Tweets":http://donatemytweets.com/ by @[[lyleg|https://twitter.com/lyleg]]
+* "Kohana Module":http://github.com/antpaw/kohana_twitteroauth by @[[antpaw|https://twitter.com/antpaw]]
+* "Tracly":http://trac.ly/ by @[[sopppas|https://twitter.com/sopppas]]
+* "Shortlst":http://shortlst.com/ by @[[icodemyownshit|https://twitter.com/icodemyownshit]]
+* "simpleTAPI":http://tech.gtaero.net/code/twitter-api-library by @[[Navarr|https://twitter.com/navarr]]
+* "TwCLI":http://twcli.koneko-chan.net/ by @[[Navarr|https://twitter.com/navarr]]
+* "Awesome Lists":http://awesomeli.st by @[[AwesomeLists|https://twitter.com/awesomelists]]
+* "PS3 Heroes":http://ps3heroes.com by @[[ps3heroes|https://twitter.com/ps3heroes]]
+* "Brazen Careerist":http://www.brazencareerist.com by @[[BrazenCareerist|https://twitter.com/brazencareerist]]
+* "HybridAuth":http://hybridauth.sourceforge.net/ by @[[hybridAuth|https://twitter.com/hybridAuth]]
+* "HabboWiki":http://habbowiki.org by @[[hintswen|https://twitter.com/hintswen]]
+* "Thingfo":http://www.thingfo.com by @[[thingfo|https://twitter.com/thingfo]]
+* "phpbb3 Sign in with twitter":http://dirtmind.wordpress.com/2009/07/21/phpbb3-sign-in-with-twitter/ by @[[dirtmind|https://twitter.com/dirtmind]]
+* "Twigel":http://www.wuestenigel.com/twigel/ by @[[wuestenigel|https://twitter.com/wuestenigel]]
+* "Hawkee":http://www.hawkee.com/ by @[[Hawkee|https://twitter.com/Hawkee]]
+* "Foller.me":http://foller.me/ by @[[kovshenin|https://twitter.com/kovshenin]]
+* "Reisgeschiedenis.nl (dutch)":http://www.reisgeschiedenis.nl/ by @[[JannickBolten|https://twitter.com/JannickBolten]]
+* "phpMyFAQ 2.7":http://www.phpmyfaq.de/ by @[[ThorstenRinne|https://twitter.com/ThorstenRinne]]
 
 h2. Libraries based on TwitterOAuth
 * [[Arc90-TwitterOAuth|http://github.com/ajlea2k/arc90-twitteroauth]] by @[[yemkay|https://twitter.com/yemkay]]
