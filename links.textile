@@ -8,7 +8,7 @@ h2. Presentations
 * [[Sign In With Twitter |http://www.slideshare.net/vasanthgvk/signin-with-twitter]] by @[[vasanthgvk|https://twitter.com/#!/vasanthgvk]]
 
 h2. Community Guides
-* [[Twitter API: Tweet with PHP|http://bobbelderbos.com/2010/12/twitter-api-tweet-with-php/]] by @[[https://twitter.com/#!/bbelderbos|bbelderbos]]
+* [[Twitter API: Tweet with PHP|http://bobbelderbos.com/2010/12/twitter-api-tweet-with-php/]] by @[[bbelderbos|https://twitter.com/#!/bbelderbos]]
 * [[Twitter, PHP oAuth: update status|http://ditio.net/2010/06/07/twitter-php-oauth-update-status/]] by @[[GregWiniarski|https://twitter.com/#!/GregWiniarski]]
 * [[Easy Twitter Integration|http://www.esalman.net/2010/easy-twitter-integration-php/]] by [[Not Found In Wiki|http://www.esalman.net/blog/]]
 * [[Geotagging and Twitter|http://www.flashbyz.com/blog/geotagging-and-twitter/]] by @[[webchunks|https://twitter.com/#!/webchunks]]
