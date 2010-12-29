@@ -40,6 +40,7 @@ h2. Community Guides
 * "Writing Your First Twitter Application with OAuth":http://www.snipe.net/2009/07/writing-your-first-twitter-application-with-oauth/ by @[[snipeyhead|https://twitter.com/snipeyhead]]
 
 h2. Projects using TwitterOAuth
+* [[Twippr|http://twippr.com/]] by @[[twipprapp|https://twitter.com/#!/twipprApp]]
 * [[TwitFwd|http://www.twitfwd.com/]] by @[[theluctus|https://twitter.com/theluctus]]
 * [[Serato ScratchLive! Scrobbler|https://github.com/ben-xo/sslscrobbler]] by @[[benxo|https://twitter.com/benxo]]
 * [[Twitter Voice|http://www.kookoo.in/twittervoice/]]
