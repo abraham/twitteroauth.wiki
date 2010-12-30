@@ -8,6 +8,7 @@ h2. Presentations
 * [[Sign In With Twitter |http://www.slideshare.net/vasanthgvk/signin-with-twitter]] by @[[vasanthgvk|https://twitter.com/#!/vasanthgvk]]
 
 h2. Community Guides
+* [[Using YOURLS And The Twitter API With Google Reader’s Custom SendTo Link|http://www.dougv.com/blog/2010/12/30/using-yourls-and-the-twitter-api-with-google-readers-custom-sendto-link/]] by @[[dougvdotcom|https://twitter.com/#!/dougvdotcom]]
 * [[Add voice to your twitter account using KooKoo and Twitter API|http://cloudtelephony.blogspot.com/2010_12_01_archive.html]] by [[Cloud Telephony Experiments|http://cloudtelephony.blogspot.com/]]
 * [[Twitter API: Tweet with PHP|http://bobbelderbos.com/2010/12/twitter-api-tweet-with-php/]] by @[[bbelderbos|https://twitter.com/#!/bbelderbos]]
 * [[Twitter, PHP oAuth: update status|http://ditio.net/2010/06/07/twitter-php-oauth-update-status/]] by @[[GregWiniarski|https://twitter.com/#!/GregWiniarski]]
