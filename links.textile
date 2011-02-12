@@ -42,6 +42,7 @@ h2. Community Guides
 * "Writing Your First Twitter Application with OAuth":http://www.snipe.net/2009/07/writing-your-first-twitter-application-with-oauth/ by @[[snipeyhead|https://twitter.com/snipeyhead]]
 
 h2. Projects using TwitterOAuth
+* [[Twitalizer|http://twitalyzer.com/]] by @[[twitalizer|https://twitter.com/#!/twitalyzer]]
 * [[TweetAndGive|http://tweetandgive.org/home]] by @[[solarsilk|https://twitter.com/#!/solarsilk]]
 * [[Twippr|http://twippr.com/]] by @[[twipprapp|https://twitter.com/#!/twipprApp]]
 * [[TwitFwd|http://www.twitfwd.com/]] by @[[theluctus|https://twitter.com/theluctus]]
