@@ -8,6 +8,7 @@ h2. Presentations
 * [[Sign In With Twitter |http://www.slideshare.net/vasanthgvk/signin-with-twitter]] by @[[vasanthgvk|https://twitter.com/#!/vasanthgvk]]
 
 h2. Community Guides
+* [[Create a Twitter Bot With PHP, YOURLs and Cron|http://nothing.golddave.com/?p=1866]] by @[[golddave|https://twitter.com/#!/golddave]]
 * [[Automatic Magento Product Marketing Tweets for Twitter|http://blog.gaiterjones.com/automatic-magento-product-marketing-tweets-for-twitter/]] by @[[gaiterjones|https://twitter.com/#!/gaiterjones]]
 * [[Using YOURLS And The Twitter API With Google Reader’s Custom SendTo Link|http://www.dougv.com/blog/2010/12/30/using-yourls-and-the-twitter-api-with-google-readers-custom-sendto-link/]] by @[[dougvdotcom|https://twitter.com/#!/dougvdotcom]]
 * [[Add voice to your twitter account using KooKoo and Twitter API|http://cloudtelephony.blogspot.com/2010_12_01_archive.html]] by [[Cloud Telephony Experiments|http://cloudtelephony.blogspot.com/]]
