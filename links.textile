@@ -116,6 +116,7 @@ h2. Projects using TwitterOAuth
 * "Foller.me":http://foller.me/ by @[[kovshenin|https://twitter.com/kovshenin]]
 * "Reisgeschiedenis.nl (dutch)":http://www.reisgeschiedenis.nl/ by @[[JannickBolten|https://twitter.com/JannickBolten]]
 * "phpMyFAQ 2.7":http://www.phpmyfaq.de/ by @[[ThorstenRinne|https://twitter.com/ThorstenRinne]]
+* "PSPったー":http://psptter.dip.jp/ by @[[_dozen_|https://twitter.com/_dozen_]]
 
 h2. Libraries based on TwitterOAuth
 * [[Arc90-TwitterOAuth|http://github.com/ajlea2k/arc90-twitteroauth]] by @[[yemkay|https://twitter.com/yemkay]]
