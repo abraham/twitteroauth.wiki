@@ -121,3 +121,4 @@ h2. Projects using TwitterOAuth
 h2. Libraries based on TwitterOAuth
 * [[Arc90-TwitterOAuth|http://github.com/ajlea2k/arc90-twitteroauth]] by @[[yemkay|https://twitter.com/yemkay]]
 * [[FacebookOAuth|http://github.com/Zae/FacebookOAuth]] by @[[PolarZoe|https://twitter.com/PolarZoe]]
+* [[TumblrOAuth|https://github.com/jacobbudin/tumblroauth]] by @[[jacobbudin|https://twitter.com/jacobbudin]]
