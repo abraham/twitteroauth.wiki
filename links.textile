@@ -3,6 +3,7 @@ h2. Official Links
 * "OAuth":http://oauth.net
 * "PHP":http://php.net
 * @[[OAuthLib|https://twitter.com/oauthlib]] on Twitter
+* [[TwitterOAuth on Google+|https://plus.google.com/b/116029681583257537809/]]
 
 h2. Presentations
 * [[Sign In With Twitter |http://www.slideshare.net/vasanthgvk/signin-with-twitter]] by @[[vasanthgvk|https://twitter.com/#!/vasanthgvk]]
