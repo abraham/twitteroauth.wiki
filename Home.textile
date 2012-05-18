@@ -8,5 +8,5 @@ h3. Requirements:
 * PHP 5.2.x
 * cURL
 * OpenSSL
-* The example requires PHP sessions be enabled.
+* The example requires that PHP sessions are enabled
 ~Untested on other versions of PHP~
