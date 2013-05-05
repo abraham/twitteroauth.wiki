@@ -1,3 +1,4 @@
+```php
 <?php
 require_once 'lib/twitteroauth.php';
  
@@ -32,3 +33,4 @@ function autoFollow()
 }
  
 autoFollow();
+```
