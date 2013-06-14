@@ -1,6 +1,6 @@
 h2. Welcome to the TwitterOAuth wiki
 
-* Please read the [[documentation]].
+* Please read the "documentation":https://github.com/abraham/twitteroauth/blob/master/README.md.
 * See who is using TwitterOAuth and more on the [[links]] page.
 
 
