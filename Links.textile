@@ -2,7 +2,7 @@ h2. Official Links
 * "Twitter API Documentation":https://dev.twitter.com
 * "OAuth":http://oauth.net
 * "PHP":https://php.net
-* @[[OAuthLib|https://twitter.com/oauthlib]] on Twitter
+* [[@OAuthLib|https://twitter.com/oauthlib]] on Twitter
 
 h2. Presentations
 * [[Sign In With Twitter |http://www.slideshare.net/vasanthgvk/signin-with-twitter]] by @[[vasanthgvk|https://twitter.com/#!/vasanthgvk]]
