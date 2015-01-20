@@ -1,1 +1,1 @@
-[Moved here](https://github.com/abraham/twitteroauth/blob/master/README.md)
+[Moved to https://twitteroauth.com](https://twitteroauth.com)
