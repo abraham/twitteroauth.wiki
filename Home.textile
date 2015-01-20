@@ -1,12 +1,4 @@
 h2. Welcome to the TwitterOAuth wiki
 
-* Please read the "documentation":https://github.com/abraham/twitteroauth/blob/master/README.md.
+* Please read the "documentation":https://twitteroauth.com.
 * See who is using TwitterOAuth and more on the [[links]] page.
-
-
-h3. Requirements:
-* PHP 5.2.x+
-* cURL
-* OpenSSL
-* The example requires that PHP sessions are enabled
-~Untested on other versions of PHP~
